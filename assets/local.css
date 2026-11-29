@@ -13,8 +13,7 @@ nav a.active, nav a[aria-current] { color: var(--accent-hover); background: var(
 .hero-copy h1 .name-primary { text-wrap: balance; }
 .work-section .paper-summary { font-size: 14px; line-height: 1.70; margin: 0 0 9px; color: var(--muted); }
 .publication h3 { text-wrap: pretty; }
-.pending { color: var(--muted); font-size: 12px; line-height: 1.5; padding: 2px 0; }
-.work-links { align-items: center; }
+.work-links { align-items: center; line-height: 1.5; }
 .awards-surface .award-item { grid-template-columns: 60px 1fr; padding: 6px 0; }
 .work-image { cursor: zoom-in; }
 #figure-dialog { border: 1px solid var(--line); background: #fbfcfe; color: var(--ink); border-radius: 15px; padding: 12px; max-width: calc(100vw - 20px); max-height: calc(100dvh - 24px); box-shadow: 0 20px 90px rgba(18,28,43,.3); }
@@ -48,33 +47,3 @@ nav a.active, nav a[aria-current] { color: var(--accent-hover); background: var(
 .portrait-frame img { position: absolute; width: 205.2948255114%; max-width: none; height: auto; left: -55.1143200963%; top: -32.9723225030%; }
 .projects-section { min-height: 64px; }
 @media (max-width: 760px) { .portrait-frame { width: 100%; height: auto; aspect-ratio: 1; } }
-
-/* Publication resource links follow the existing warm accent and outline icons. */
-.publication .work-links { gap: 10px 12px; }
-.work-links .publication-resource {
-  display: inline-flex;
-  align-items: center;
-  gap: 7px;
-  min-height: 34px;
-  padding: 7px 12px;
-  border: 1px solid color-mix(in srgb, var(--accent) 36%, transparent);
-  border-radius: 7px;
-  background: color-mix(in srgb, var(--accent) 9%, transparent);
-  color: var(--accent-hover);
-  font-size: .875rem;
-  font-weight: 600;
-  line-height: 1.25;
-  white-space: nowrap;
-  text-decoration: none;
-  transition: background-color .15s ease, border-color .15s ease;
-}
-.work-links .publication-resource svg { flex: 0 0 16px; }
-.work-links .publication-resource:hover {
-  background: color-mix(in srgb, var(--accent) 16%, transparent);
-  border-color: var(--accent);
-  text-decoration: none;
-}
-.work-links .publication-resource:focus-visible {
-  outline: 2px solid var(--accent);
-  outline-offset: 3px;
-}
