@@ -48,3 +48,33 @@ nav a.active, nav a[aria-current] { color: var(--accent-hover); background: var(
 .portrait-frame img { position: absolute; width: 205.2948255114%; max-width: none; height: auto; left: -55.1143200963%; top: -32.9723225030%; }
 .projects-section { min-height: 64px; }
 @media (max-width: 760px) { .portrait-frame { width: 100%; height: auto; aspect-ratio: 1; } }
+
+/* Publication resource links follow the existing warm accent and outline icons. */
+.publication .work-links { gap: 10px 12px; }
+.work-links .publication-resource {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 34px;
+  padding: 7px 12px;
+  border: 1px solid color-mix(in srgb, var(--accent) 36%, transparent);
+  border-radius: 7px;
+  background: color-mix(in srgb, var(--accent) 9%, transparent);
+  color: var(--accent-hover);
+  font-size: .875rem;
+  font-weight: 600;
+  line-height: 1.25;
+  white-space: nowrap;
+  text-decoration: none;
+  transition: background-color .15s ease, border-color .15s ease;
+}
+.work-links .publication-resource svg { flex: 0 0 16px; }
+.work-links .publication-resource:hover {
+  background: color-mix(in srgb, var(--accent) 16%, transparent);
+  border-color: var(--accent);
+  text-decoration: none;
+}
+.work-links .publication-resource:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
