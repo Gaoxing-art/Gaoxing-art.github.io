@@ -19,6 +19,7 @@
     if (!link) return;
     const href = link.getAttribute('href') || '';
     if (link.dataset.analytics === 'cv') track('cv-open');
+    else if (link.dataset.analytics === 'see2work-website') track('see2work-website-click');
     else if (href.startsWith('mailto:')) track('email-click');
     else if (/^https:\/\/github\.com\/Gaoxing-art(?:[/?#]|$)/i.test(href)) track('github-click');
   }
